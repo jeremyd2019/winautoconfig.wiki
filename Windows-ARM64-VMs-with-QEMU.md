@@ -6,7 +6,7 @@ The version in Debian Bullseye seems to work well, as does version 6.1.0-2 from 
 
 ## Firmware
 
-The version of firmware that ships along with QEMU is rather outdated.  I use a *bleeding-edge* firmware from [`debian-experimental`](https://packages.debian.org/experimental/qemu-efi-aarch64).  At the time of writing this, it appears that there is no version currently in `experimental`, but there is a version in `sid`: http://ftp.us.debian.org/debian/pool/main/e/edk2/qemu-efi-aarch64_2021.08-1_all.deb
+The version of firmware that ships along with QEMU is rather outdated.  I use a *bleeding-edge* firmware from [`debian-experimental`](https://packages.debian.org/experimental/qemu-efi-aarch64).  At the time of writing this, it appears that there is no version currently in `experimental`, but there is a version in [`sid`](https://packages.debian.org/sid/qemu-efi-aarch64): http://ftp.us.debian.org/debian/pool/main/e/edk2/qemu-efi-aarch64_2021.08-1_all.deb
 
 I use the AAVMF_{CODE,VARS}.ms.fd variant, which has the Microsoft keys for Secure Boot pre-loaded, and Secure Boot enabled.  Note that in order to use the virtio drivers, Secure Boot needs to be disabled in the "BIOS".
 
