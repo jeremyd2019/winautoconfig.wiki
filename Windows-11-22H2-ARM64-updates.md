@@ -1,5 +1,5 @@
-### As of July 2023 Patch Tuesday (2023-07-11)
-#### Build 10.0.22621.1992
+### As of August 2023 Patch Tuesday (2023-08-08)
+#### Build 10.0.22621.2134
 
-* [2023-07 Cumulative Update for Windows 11 Version 22H2 for arm64-based Systems (KB5028185)](https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/b2a872e0-0a02-4acb-a0eb-f30f610ae120/public/windows11.0-kb5028185-arm64_500ec49c779da09dbffb0b8a42b6d6f383d9e062.msu)
-* [2023-07 Cumulative Update for .NET Framework 3.5 and 4.8.1 for Windows 11, version 22H2 for ARM64 (KB5028851)](https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/updt/2023/06/windows11.0-kb5028851-arm64-ndp481_8f06083508a96122af1a8281bb98d27a54b08a25.msu)
+* [2023-08 Cumulative Update for Windows 11 Version 22H2 for arm64-based Systems (KB5029263)](https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6c599686-cf2d-4c0a-a0b3-43f70ae65cc7/public/windows11.0-kb5029263-arm64_1f304c1a3c26590d6539e2379d64fdf1a25322d2.msu)
+* [2023-08 Cumulative Update for .NET Framework 3.5 and 4.8.1 for Windows 11, version 22H2 for ARM64 (KB5028948)](https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/07/windows11.0-kb5028948-arm64_00bcd417df5d559089ad72c387815f5c16273c9d.msu)
