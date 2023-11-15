@@ -1,5 +1,5 @@
-### As of October 2023 Patch Tuesday (2023-10-11)
-#### Build 10.0.19045.3570
+### As of November 2023 Patch Tuesday (2023-11-14)
+#### Build 10.0.19045.3693
 
-* [2023-10 Cumulative Update for Windows 10 Version 22H2 for ARM64-based Systems (KB5031356)](https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2023/10/windows10.0-kb5031356-arm64_28effb128fe3a40221e913a03aef04c2a8f043cb.msu)
-* [2023-10 Cumulative Update for .NET Framework 3.5 and 4.8 for Windows 10 Version 22H2 for ARM64 (KB5031224)](https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/updt/2023/08/windows10.0-kb5030841-arm64-ndp48_8a53e92084542c2d3ff4e6fa22fb79e90d7131df.msu)
+* [2023-11 Cumulative Update for Windows 10 Version 22H2 for ARM64-based Systems (KB5032189)](https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/11/windows10.0-kb5032189-arm64_fbd330648a90d373f3e055a02a37efbd72660775.msu)
+* [2023-11 Cumulative Update for .NET Framework 3.5 and 4.8 for Windows 10 Version 22H2 for ARM64 (KB5032339)](https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2023/11/windows10.0-kb5031988-arm64-ndp48_c02403460261b121b286196beff5bc20edc84cd6.msu)
