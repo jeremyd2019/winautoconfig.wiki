@@ -52,6 +52,8 @@ qemu-system-aarch64 \
 	"$@"
 ```
 
+**NOTE** for Windows 11 24H2, you will need to use `-cpu cortex-a710` (in a version of qemu new enough to support it)
+
 `-m` is the amount of memory in MB, and `-smp` is the number of cores to provide the VM.  For KVM, remove `,virtualization=true` from `-M` (nested virtualization isn't supported for aarch64), change `-accel` to `kvm`, and change `-cpu` to `max`.
 
 On the first boot, you are going to need to hit <kbd>Esc</kbd> at the firmware loading screen to get into the configuration UI.  In there, go to `Device Manager`, `Secure Boot Configuration`, and uncheck `Attempt Secure Boot`.  Then <kbd>Esc</kbd> out, go to `OVMF Platform Configuration`, and change the preferred resolution to `1024x768`.  `Commit changes and exit`, <kbd>Esc</kbd> back to the main menu, and `Reset`.  Hit <kdb>Esc</kbd> again to get back into the UI.  Go to `Boot Manager`, and select the `UEFI QEMU NVMe Ctrl nvme-1 1` option to boot the Windows image.  As part of its setup, it will add a `Windows Boot Manager` boot entry to the top of the list, so you don't have to worry about changing the boot order right now.
