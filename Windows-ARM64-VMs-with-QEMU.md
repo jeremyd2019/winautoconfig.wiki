@@ -52,7 +52,7 @@ qemu-system-aarch64 \
 	"$@"
 ```
 
-**NOTE** for Windows 11 24H2, you will need to use `-cpu cortex-a710` (in a version of qemu new enough to support it)
+**NOTE** for Windows 11 24H2, you might need to use `-cpu cortex-a710` (in a version of qemu new enough to support it)
 
 `-m` is the amount of memory in MB, and `-smp` is the number of cores to provide the VM.  For KVM, remove `,virtualization=true` from `-M` (nested virtualization isn't supported for aarch64), change `-accel` to `kvm`, and change `-cpu` to `max`.
 
